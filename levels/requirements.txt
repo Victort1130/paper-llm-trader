@@ -1,0 +1,6 @@
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+yfinance>=0.2.40     # 只有抓真實資料時需要
+anthropic>=2.0       # 只有第三關 live 模式需要
+pytest>=7            # 跑測試
